@@ -1,7 +1,11 @@
-<h1 align="center">Hi there, I'm Thejaswini 👋</h1>
+<h1 align="center">Hey, I'm Thejaswini 👋🚀</h1>
 
 <p align="center">
-  <em>Building with Machine Learning, Data & a bit of Security on the side</em>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F7931E&center=true&vCenter=true&width=600&lines=Training+neural+nets+like+they're+my+pets+%F0%9F%A4%96;Turning+coffee+%E2%98%95+into+code;Debugging%3A+99%25+staring+into+the+void;Currently+arguing+with+my+CNN+about+life+choices" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <img src="https://media.giphy.com/media/hEc4k5pN17GZq/giphy.gif" width="300" alt="coding gif"/>
 </p>
 
 <p align="center">
@@ -11,21 +15,33 @@
   <a href="https://leetcode.com/u/Thejaswini-Peddiraju/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
+  <img src="https://komarev.com/ghpvc/?username=thejaswini-peddiraju&style=for-the-badge&color=orange&label=PROFILE+VIEWS" />
 </p>
 
 ---
 
-### 🚀 About Me
+### 🎭 A Little About Me (in meme form)
 
-- 🔭 I'm currently working on projects that mix **Machine Learning**, **Data Visualization**, and **Secure System Design**
-- 🌱 I enjoy building things that are both technically sound and genuinely useful — from mental health dashboards to spam detection tools
-- 💡 Interested in the intersection of AI and real-world impact (health, security, automation)
-- 🧩 Actively solving problems on LeetCode to sharpen my DSA skills
-- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/p-thejaswini/)
+```
+if life.gives(lemons):
+    me.make(spam_detector)   # yes really, I made one
+elif brain == "stuck":
+    me.stare_at(jupyter_notebook)
+    me.blame("the CNN")
+else:
+    me.ship_it()  # 🚢
+```
+
+- 🧠 I teach machines to recognize digits, spam texts, and occasionally my own bad life decisions
+- 🛡️ I build "secure" systems, but my desk is chaos-driven architecture
+- 📊 My Streamlit dashboards have better UX than my sleep schedule
+- 🐍 Python and I are in a committed relationship. JavaScript is... complicated.
+- 🏆 I collect LeetCode problems like Pokémon — gotta solve 'em all
+- 👻 Status: probably debugging something at 2 AM right now
 
 ---
 
-### 🛠️ Tech Stack
+### 🛠️ My Toolbox (aka what I yell at most)
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
@@ -40,30 +56,39 @@
 
 ---
 
-### 📌 Featured Projects
+### 📌 Things I Built (that actually work, mostly)
 
-| Project | Description |
-|---|---|
-| 🔢 [MNIST-CNN](https://github.com/thejaswini-peddiraju/MNIST-CNN) | Digit recognition using a Convolutional Neural Network |
-| 🧠 [student-mental-health-dashboard](https://github.com/thejaswini-peddiraju/student-mental-health-dashboard) | Interactive Streamlit dashboard analyzing student mental health using ML |
-| 🛡️ [secure-support-system](https://github.com/thejaswini-peddiraju/secure-support-system) | Role-based incident reporting system with a privacy-first architecture |
-| 📩 [Spam-SMS-Detection](https://github.com/thejaswini-peddiraju/Spam-SMS-Detection) | Real-time spam SMS detection using NLP, TF-IDF & a Tkinter GUI |
-| 🎓 [CertiChain](https://github.com/thejaswini-peddiraju/HackIndia-Spark6-2025-Code-and-Chaos) | Secure certificate generation & validation app (Firebase + SHA-256 + jsPDF) |
-| 💻 [leetcode-solutions](https://github.com/thejaswini-peddiraju/leetcode-solutions) | My collection of LeetCode problem solutions |
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=thejaswini-peddiraju&show_icons=true&theme=default&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thejaswini-peddiraju&layout=compact&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=thejaswini-peddiraju&hide_border=true" />
-</p>
+| Project | What it does | Vibe |
+|---|---|---|
+| 🔢 [MNIST-CNN](https://github.com/thejaswini-peddiraju/MNIST-CNN) | Recognizes handwritten digits | "Is that a 7 or a cry for help?" |
+| 🧠 [student-mental-health-dashboard](https://github.com/thejaswini-peddiraju/student-mental-health-dashboard) | Streamlit dashboard for student stress & lifestyle data | Therapy, but make it ML |
+| 🛡️ [secure-support-system](https://github.com/thejaswini-peddiraju/secure-support-system) | Role-based incident reporting, privacy-first | Fort Knox, but for JavaScript |
+| 📩 [Spam-SMS-Detection](https://github.com/thejaswini-peddiraju/Spam-SMS-Detection) | NLP + TF-IDF spam classifier with a GUI | Bye bye "You've won a prize!" texts |
+| 🎓 [CertiChain](https://github.com/thejaswini-peddiraju/HackIndia-Spark6-2025-Code-and-Chaos) | Secure certificate generation & validation | Hackathon chaos → clean app |
+| 💻 [leetcode-solutions](https://github.com/thejaswini-peddiraju/leetcode-solutions) | My LeetCode grind, documented | Brain gymnastics |
 
 ---
 
-<p align="center"><em>Thanks for stopping by — feel free to explore my repos and connect!</em></p>
+### 📊 The Receipts
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=thejaswini-peddiraju&show_icons=true&theme=radical&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thejaswini-peddiraju&layout=compact&theme=radical&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=thejaswini-peddiraju&theme=radical&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=thejaswini-peddiraju&theme=react-dark&hide_border=true" />
+</p>
+
+---
+
+<p align="center">
+  <img src="https://media.giphy.com/media/xT9IgG50Fb7Mi0prBC/giphy.gif" width="250" alt="thanks for visiting"/>
+</p>
+
+<h3 align="center">Thanks for scrolling this far, you deserve a cookie 🍪</h3>
+<p align="center"><em>Star a repo, drop a follow, or just say hi — I don't bite (my code might) 😄</em></p>

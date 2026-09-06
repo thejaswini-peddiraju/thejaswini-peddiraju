@@ -31,13 +31,6 @@
 
 ---
 
-### 💃♟️ Beyond the Code
-
-- ♟️ **Chess enthusiast** — I plan my openings better than I plan my sprints. Ask me for a game, I dare you.
-- 💃 **Kuchipudi dancer** — turns out mudras and muscle memory transfer surprisingly well to muscle-memorizing syntax
-- 🎯 Whether it's a chessboard or a codebase, I'm still just looking for the next best move
-
----
 
 ### 🛠️ My Toolbox (aka what I yell at most)
 

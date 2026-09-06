@@ -20,17 +20,7 @@
 
 ---
 
-### 🎭 A Little About Me (in meme form)
-
-```
-if life.gives(lemons):
-    me.make(spam_detector)   # yes really, I made one
-elif brain == "stuck":
-    me.stare_at(jupyter_notebook)
-    me.blame("the CNN")
-else:
-    me.ship_it()  # 🚢
-```
+### 🎭 A Little About Me
 
 - 🧠 I teach machines to recognize digits, spam texts, and occasionally my own bad life decisions
 - 🛡️ I build "secure" systems, but my desk is chaos-driven architecture
@@ -41,11 +31,21 @@ else:
 
 ---
 
+### 💃♟️ Beyond the Code
+
+- ♟️ **Chess enthusiast** — I plan my openings better than I plan my sprints. Ask me for a game, I dare you.
+- 💃 **Kuchipudi dancer** — turns out mudras and muscle memory transfer surprisingly well to muscle-memorizing syntax
+- 🎯 Whether it's a chessboard or a codebase, I'm still just looking for the next best move
+
+---
+
 ### 🛠️ My Toolbox (aka what I yell at most)
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" />
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
@@ -65,6 +65,8 @@ else:
 | 🛡️ [secure-support-system](https://github.com/thejaswini-peddiraju/secure-support-system) | Role-based incident reporting, privacy-first | Fort Knox, but for JavaScript |
 | 📩 [Spam-SMS-Detection](https://github.com/thejaswini-peddiraju/Spam-SMS-Detection) | NLP + TF-IDF spam classifier with a GUI | Bye bye "You've won a prize!" texts |
 | 🎓 [CertiChain](https://github.com/thejaswini-peddiraju/HackIndia-Spark6-2025-Code-and-Chaos) | Secure certificate generation & validation | Hackathon chaos → clean app |
+| 🛍️ [Flipzon](https://github.com/thejaswini-peddiraju/flipzon) | Full-stack e-commerce platform on microservices (Spring Boot + Angular + MySQL + Eureka) | "Amazon" energy, cozier vibes |
+| 📈 [StockScope](https://github.com/thejaswini-peddiraju/StockScope) | Angular app for tracking & analyzing stocks | Watching numbers go up (hopefully) |
 | 💻 [leetcode-solutions](https://github.com/thejaswini-peddiraju/leetcode-solutions) | My LeetCode grind, documented | Brain gymnastics |
 
 ---
